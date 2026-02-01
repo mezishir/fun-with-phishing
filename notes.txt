@@ -1,0 +1,26 @@
+The idea is to build an interactive game to learn about phishing emails.
+
+game start
+-start button
+
+random levels
+
+multiple red flags for emails
+
+options for valid emails
+
+Red Flag Categories to Look For
+    • Sender Issues - Suspicious email address, domain misspellings
+    • Urgency Tactics - Threats, time pressure, fear
+    • Poor Quality - Grammar errors, formatting issues
+    • Suspicious Links - Hover over links, check domains
+    • Generic Greetings - "Dear Customer" instead of your name
+    • Unexpected Content - Unsolicited offers, threats
+
+    Each choice should include a short explanation and what to look for
+    Don't forget to explain why it is a problem
+
+    end the game with advice on how to avoid scams
+    must be skippable.
+
+Game must be 5 questions long for the task
