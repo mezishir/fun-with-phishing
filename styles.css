@@ -16,7 +16,7 @@
     z-index:3;
 }
 .window {
-    background-color: blueviolet;
+    background-color: rgb(165, 221, 253);
     position: absolute;
     top: 23%;
     left: 15%;
@@ -24,6 +24,11 @@
     height: 58%;
     z-index: 1;
     pointer-events: none;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    overflow: hidden;
+    
 }
 body {
     background-image: url(images/ChatGPTBackground.png);
